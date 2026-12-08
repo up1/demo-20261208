@@ -11,6 +11,7 @@ description: Web development with React and tailwind css
 1. Analyze the user interface mock up and requirements.
    - use [Modern Web Guidance](https://developer.chrome.com/docs/modern-web-guidance) to ensure best practices in web development
 2. Break down the UI into React components and identify their state and props requirements.
+   - use `react-component-design` skill's composition and single-responsibility principles to structure your components effectively
 3. Implement state management using React hooks.
 4. Implement the React components with the identified state and props.
 5. Style components with Tailwind CSS.
