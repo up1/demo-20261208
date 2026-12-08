@@ -1,0 +1,114 @@
+- generic [ref=f1e2]:
+  - banner [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - generic [ref=f1e5]:
+        - link "SlipLedger" [ref=f1e6] [cursor=pointer]:
+          - /url: ../ledger-dashboard/LedgerDashboard.html
+          - generic [aria-hidden] [ref=f1e8]: receipt_long
+        - navigation "เมนูหลัก" [ref=f1e10]:
+          - link "อัปโหลดและตรวจสลิป" [ref=f1e11] [cursor=pointer]:
+            - /url: SlipUploadReview.html
+            - generic [aria-hidden] [ref=f1e12]: document_scanner
+          - link "แดชบอร์ดสรุปยอด" [ref=f1e14] [cursor=pointer]:
+            - /url: ../ledger-dashboard/LedgerDashboard.html
+            - generic [aria-hidden] [ref=f1e15]: bar_chart
+      - generic [ref=f1e17]:
+        - generic [ref=f1e18]: ธ.ค. 2569
+        - link "ดูรายการทั้งหมด" [ref=f1e19] [cursor=pointer]:
+          - /url: ../ledger-dashboard/LedgerDashboard.html
+          - generic [aria-hidden] [ref=f1e20]: table_rows
+  - main [ref=f1e22]:
+    - generic [ref=f1e23]:
+      - generic [ref=f1e24]:
+        - heading "บันทึกสลิปรายรับรายจ่าย" [level=1] [ref=f1e25]
+        - paragraph [ref=f1e26]: อัปโหลดภาพสลิปโอนเงิน ระบบจะอ่านข้อมูลอัตโนมัติเพื่อให้คุณตรวจสอบ แก้ไข และอนุมัติบันทึกเข้าแดชบอร์ด
+      - list "ขั้นตอนการบันทึกสลิป" [ref=f1e27]:
+        - listitem [ref=f1e28]:
+          - generic [aria-hidden] [ref=f1e29]: check_circle
+          - generic [ref=f1e30]: 1. อัปโหลดไฟล์
+        - generic [aria-hidden] [ref=f1e31]: /
+        - listitem [ref=f1e32]:
+          - generic [aria-hidden] [ref=f1e33]: check_circle
+          - generic [ref=f1e34]: 2. อ่านข้อมูลสลิป
+        - generic [aria-hidden] [ref=f1e35]: /
+        - listitem [ref=f1e36]:
+          - generic [aria-hidden] [ref=f1e37]: edit_note
+          - generic [ref=f1e38]: 3. ตรวจสอบและอนุมัติ
+        - generic [aria-hidden] [ref=f1e39]: /
+        - listitem [ref=f1e40]:
+          - generic [aria-hidden] [ref=f1e41]: dashboard
+          - generic [ref=f1e42]: 4. แสดงผลในแดชบอร์ด
+    - generic [ref=f1e43]:
+      - generic [ref=f1e44]:
+        - article [ref=f1e45]:
+          - generic [ref=f1e46]:
+            - generic [ref=f1e47]:
+              - generic [aria-hidden] [ref=f1e48]: image
+              - generic [ref=f1e49]:
+                - heading "ภาพสลิปต้นฉบับ" [level=2] [ref=f1e50]
+                - paragraph [ref=f1e51]: kbank_slip_07122026.jpg • 1.8 MB
+            - button "ขยายดูภาพสลิป" [ref=f1e52] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f1e53]: zoom_in
+          - img "ตัวอย่างภาพสลิปโอนเงินธนาคารกสิกรไทย ยอด 1,450.00 บาท" [ref=f1e55]
+        - generic [ref=f1e56] [cursor=pointer]:
+          - button "อัปโหลดสลิปใหม่ หรือเปลี่ยนไฟล์ ลากไฟล์มาวางหรือคลิกเลือก • รองรับ JPG, PNG ขนาดไม่เกิน 10 MB" [ref=f1e57]
+          - generic [aria-hidden] [ref=f1e58]: cloud_upload
+          - generic [ref=f1e59]: อัปโหลดสลิปใหม่ หรือเปลี่ยนไฟล์
+          - generic [ref=f1e60]: ลากไฟล์มาวางหรือคลิกเลือก • รองรับ JPG, PNG ขนาดไม่เกิน 10 MB
+      - article [ref=f1e62]:
+        - generic [ref=f1e63]:
+          - generic [ref=f1e64]:
+            - heading "ตรวจสอบและแก้ไขข้อมูลจากสลิป" [level=2] [ref=f1e65]
+            - paragraph [ref=f1e66]: ระบบ OCR ดึงข้อมูลจากสลิปอัตโนมัติ คุณสามารถปรับแก้ได้ทุกช่องก่อนอนุมัติ
+          - generic [ref=f1e67]:
+            - generic [aria-hidden] [ref=f1e68]: verified
+            - generic [ref=f1e69]: อ่านข้อมูลสำเร็จ 98%
+        - generic [ref=f1e70]:
+          - generic [ref=f1e71]:
+            - generic [ref=f1e72]: ประเภทรายการ
+            - generic [ref=f1e73]:
+              - button "รายจ่าย (เงินออก)" [ref=f1e74] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f1e75]: arrow_upward
+              - button "รายรับ (เงินเข้า)" [ref=f1e77] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f1e78]: arrow_downward
+          - generic [ref=f1e80]:
+            - generic [ref=f1e81]:
+              - generic [ref=f1e82]: จำนวนเงิน (บาท)
+              - generic [ref=f1e83]:
+                - generic [aria-hidden]: payments
+                - textbox "จำนวนเงิน (บาท)" [ref=f1e84]: 1,450.00
+            - generic [ref=f1e85]:
+              - generic [ref=f1e86]: วันที่และเวลาที่โอน
+              - textbox "วันที่และเวลาที่โอน" [ref=f1e87]: 07/12/2026 14:32 น.
+          - generic [ref=f1e88]:
+            - generic [ref=f1e89]:
+              - generic [ref=f1e90]: ชื่อผู้รับ / ร้านค้า
+              - textbox "ชื่อผู้รับ / ร้านค้า" [ref=f1e91]: บจก. สตาร์บัคส์ คอฟฟี่ (ประเทศไทย)
+            - generic [ref=f1e92]:
+              - generic [ref=f1e93]: หมวดหมู่
+              - combobox "หมวดหมู่" [ref=f1e94]:
+                - option "อาหารและเครื่องดื่ม" [selected]
+                - option "ค่าเดินทาง"
+                - option "อุปกรณ์และซอฟต์แวร์"
+                - option "ค่าสาธารณูปโภค"
+                - option "รายรับฟรีแลนซ์"
+                - option "เงินเดือน / โบนัส"
+          - generic [ref=f1e95]:
+            - generic [ref=f1e96]:
+              - generic [ref=f1e97]: ธนาคาร / ช่องทาง
+              - textbox "ธนาคาร / ช่องทาง" [ref=f1e98]: KBank → PromptPay
+            - generic [ref=f1e99]:
+              - generic [ref=f1e100]: เลขที่อ้างอิงสลิป
+              - textbox "เลขที่อ้างอิงสลิป" [ref=f1e101]: 014341120321BOR09211
+          - generic [ref=f1e102]:
+            - generic [ref=f1e103]: บันทึกช่วยจำ (ถ้ามี)
+            - textbox "บันทึกช่วยจำ (ถ้ามี)" [ref=f1e104]:
+              - /placeholder: เพิ่มรายละเอียดเพิ่มเติม เช่น ชื่อโปรเจกต์ หรือเลขใบเสร็จ
+              - text: นัดประชุมงานออกแบบระบบกับลูกค้า
+          - generic [ref=f1e105] [cursor=pointer]:
+            - checkbox "ยืนยันว่าข้อมูลยอดเงิน ประเภท และวันที่ตรงกับภาพสลิปต้นฉบับ และพร้อมบันทึกรายการเข้าสู่ระบบบัญชี" [checked] [ref=f1e106]
+            - generic [ref=f1e107]: ยืนยันว่าข้อมูลยอดเงิน ประเภท และวันที่ตรงกับภาพสลิปต้นฉบับ และพร้อมบันทึกรายการเข้าสู่ระบบบัญชี
+          - generic [ref=f1e108]:
+            - button "คืนค่าที่อ่านได้" [ref=f1e109] [cursor=pointer]
+            - button "อนุมัติและบันทึกรายการ" [ref=f1e111] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f1e112]: check_circle
