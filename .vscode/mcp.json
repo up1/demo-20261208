@@ -1,0 +1,36 @@
+{
+	"servers": {
+		"playwright": {
+			"command": "npx",
+			"args": [
+				"@playwright/mcp@latest"
+			]
+		},
+		"drawio": {
+			"command": "npx",
+			"args": [
+				"-y",
+				"@drawio/mcp"
+			],
+			"env": {
+				"DRAWIO_BASE_URL": "${input:mcp-0783b764-e4c2-42dc-a0b4-0e5628087f9d}",
+				"DRAWIO_BROWSER": "${input:mcp-ef6d0406-7ac6-4720-94a2-f1ceaf9ce43d}"
+			},
+			"type": "stdio"
+		}
+	},
+	"inputs": [
+		{
+			"id": "mcp-0783b764-e4c2-42dc-a0b4-0e5628087f9d",
+			"type": "promptString",
+			"description": "Draw.io Base URL",
+			"password": true
+		},
+		{
+			"id": "mcp-ef6d0406-7ac6-4720-94a2-f1ceaf9ce43d",
+			"type": "promptString",
+			"description": "Draw.io Browser",
+			"password": true
+		}
+	]
+}
