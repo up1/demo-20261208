@@ -3,7 +3,7 @@
 Input: bank slip image file
 
 ## User Flow
-1. Upload slip file (jpg, png, <=10mb)
+1. Upload slip file (jpg, png, <=20mb)
 2. Read data from slip and show in web ( preview)
    - Send slip file to api for data extraction and receive extracted data (POST /api/upload-slip)
 3. User review/edit and approve
@@ -14,7 +14,7 @@ Input: bank slip image file
 
 | Field | Type | Required | Error Message |
 |-------|------|----------|------------|
-| upload file | file | Yes | Must be a valid image file (jpg, png) and <=10mb |
+| upload file | file | Yes | Must be a valid image file (jpg, png) and <=20mb |
 | amount | string | Yes | Must be a valid currency format |
 | dateTime | string | Yes | Must be a valid date and time |
 | payee | string | Yes | Cannot be empty |
@@ -30,7 +30,7 @@ Input: bank slip image file
 #### Request
 - Content-Type: multipart/form-data
 - Body:
-  - upload file: bank slip image file (jpg, png, <=10mb)
+  - upload file: bank slip image file (jpg, png, <=20mb)
 
 #### Response
 - Status: 200 OK
