@@ -14,6 +14,17 @@ if (import.meta.env.VITE_MOCK_API !== 'false') {
       return [400, { error: 'Invalid file format or size' }]
     }
     if (scenario === 500) return [500, { error: 'Server error, please try again later' }]
+    if (file.name === 'slip02.jpeg') {
+      return [200, {
+        amount: '115.00',
+        dateTime: '07/12/2026 14:32 น.',
+        payee: 'OTT',
+        category: 'อาหารและเครื่องดื่ม',
+        bank: 'KBank → PromptPay',
+        reference: '014341120321BOR09211',
+        note: 'ซื้อกาแฟ',
+      }]
+    }
     return [200, { ...DEFAULT_FORM_VALUES }]
   })
 }
