@@ -72,8 +72,8 @@ function SlipPreviewPanel({
             <ImageIcon className="shrink-0 text-[#7b4400]" size={20} aria-hidden="true" />
             <div className="min-w-0">
               <h2 id="preview-title" className="font-semibold text-[#1b1c1a]">ภาพสลิปต้นฉบับ</h2>
-              <p className="truncate font-mono text-xs text-[#524438]" title={selectedFile?.name ?? 'kbank_slip_07122026.jpg'}>
-                {selectedFile ? `${selectedFile.name} • ${formatFileSize(selectedFile.size)}` : 'kbank_slip_07122026.jpg • 1.80 MB'}
+              <p className="truncate font-mono text-xs text-[#524438]" title={selectedFile?.name ?? 'ภาพตัวอย่าง'}>
+                {selectedFile ? `${selectedFile.name} • ${formatFileSize(selectedFile.size)}` : 'ภาพตัวอย่าง · ยังไม่ได้เลือกไฟล์'}
               </p>
             </div>
           </div>
@@ -81,6 +81,7 @@ function SlipPreviewPanel({
             className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded border border-[#d7c3b3] bg-[#f4f4f0] text-[#1b1c1a] transition hover:bg-[#efeeea]"
             type="button"
             aria-label={zoomed ? 'ย่อภาพสลิป' : 'ขยายดูภาพสลิป'}
+            title={zoomed ? 'ย่อภาพสลิป' : 'ขยายดูภาพสลิป'}
             aria-pressed={zoomed}
             onClick={onToggleZoom}
           >

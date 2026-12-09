@@ -8,6 +8,34 @@
   min-width: 0;
 }
 
+.slip-page {
+  letter-spacing: 0;
+}
+
+.slip-page :disabled {
+  cursor: not-allowed;
+}
+
+.slip-page button:disabled {
+  opacity: 0.55;
+}
+
+.field-error {
+  color: #93000a;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.form-field [aria-invalid="true"] {
+  border-color: #ba1a1a;
+  background-color: #fff3f1;
+}
+
+.upload-zone:focus-within {
+  outline: 3px solid #00729a;
+  outline-offset: 3px;
+}
+
 .step-pill {
   display: inline-flex;
   min-height: 28px;
@@ -398,6 +426,13 @@
 }
 
 @media (max-width: 639px) {
+  .form-field input,
+  .form-field select,
+  .field-with-icon input {
+    min-height: 48px;
+    font-size: 16px;
+  }
+
   .step-pill {
     font-size: 10px;
     padding-inline: 7px;
