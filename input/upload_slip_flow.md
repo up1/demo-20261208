@@ -59,3 +59,23 @@ Input: bank slip image file
   "error": "Server error, please try again later"
 }
 ```
+
+## UI test cases
+
+### Test Case 1: Upload valid slip
+* test tags = feature01, slip
+
+1. Open the application at http://localhost:5173/
+2. Upload slip @input/slip02.jpeg
+3. Verify that extracted fields are displayed correctly
+
+| Field | Expected Value |
+|-------|----------------|
+| amount | 115.00 |
+| payee | OTT |
+| category | อาหารและเครื่องดื่ม |
+| bank | KBank → PromptPay |
+| note | ซื้อกาแฟ |
+
+4. Review and confirm the extracted fields
+5. Approve the slip and verify that the data is shown in the dashboard
